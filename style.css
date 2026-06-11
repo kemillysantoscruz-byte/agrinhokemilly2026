@@ -1,0 +1,151 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Variáveis de Cores (Modo Claro) */
+:root {
+    --bg-page: #f4f7f6;
+    --bg-card: #ffffff;
+    --text-main: #2d3748;
+    --text-muted: #718096;
+    --primary: #2f855a;
+    --accent: #c53030;
+    --bg-alerta: #fff5f5;
+    --border-alerta: #feb2b2;
+}
+
+/* Variáveis de Cores (Modo Escuro) */
+[data-theme="dark"] {
+    --bg-page: #1a202c;
+    --bg-card: #2d3748;
+    --text-main: #f7fafc;
+    --text-muted: #a0aec0;
+    --primary: #48bb78;
+    --accent: #fc8181;
+    --bg-alerta: #2c1a1a;
+    --border-alerta: #9b2c2c;
+}
+
+/* Corpo da Página */
+body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    line-height: 1.7;
+}
+
+/* Barra de Progresso */
+#progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 5px;
+    background-color: var(--primary);
+    width: 0%;
+    z-index: 1000;
+    transition: width 0.1s ease;
+}
+
+/* Barra de Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--text-muted);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.btn-theme {
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn-theme:hover {
+    opacity: 0.9;
+}
+
+/* Container do Artigo */
+.container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.post {
+    background-color: var(--bg-card);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Cabeçalho do Artigo */
+.categoria {
+    color: var(--primary);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.post-header h1 {
+    font-size: 2.2rem;
+    margin: 10px 0;
+    line-height: 1.2;
+}
+
+.meta {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+/* Conteúdo do Texto */
+.post-content p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+.introducao {
+    font-size: 1.2rem !important;
+    font-weight: 500;
+}
+
+/* Caixa de Destaque / Alerta para os Desafios */
+.box-alerta {
+    background-color: var(--bg-alerta);
+    border-left: 4px solid var(--accent);
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 0 4px 4px 0;
+}
+
+.box-alerta p {
+    margin-bottom: 0;
+}
+
+.conclusao {
+    border-top: 2px dashed var(--primary);
+    padding-top: 20px;
+    font-style: italic;
+}
